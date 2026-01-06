@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Upload File</h2>
+<form method="post" enctype="multipart/form-data">
+<input type="file" name="file" required>
+<textarea name="comment" placeholder="Comment"></textarea>
+<button type="submit">Upload</button>
+</form>
+<script src="{{ url_for('static', filename='base.js') }}" defer></script>
+{% endblock %}

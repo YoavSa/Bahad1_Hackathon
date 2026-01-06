@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Personal Data</h2>
+<ul>
+<li>Name: {{ user.name }}</li>
+<li>Email: {{ user.email }}</li>
+<li>Role: {{ user.role }}</li>
+</ul>
+<script src="{{ url_for('static', filename='base.js') }}" defer></script>
+{% endblock %}

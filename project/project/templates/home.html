@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Home</h1>
+<div class="grid">
+{% if permissions.courses %}<a class="btn" id="coursesBtn">Course Data</a>{% endif %}
+{% if permissions.personal %}<a class="btn" id="personalBtn">Personal Data</a>{% endif %}
+{% if permissions.users %}<a class="btn" id="usersBtn">Users</a>{% endif %}
+{% if permissions.upload %}<a class="btn" id="uploadBtn">Upload Files</a>{% endif %}
+</div>
+<script src="{{ url_for('static', filename='home.js') }}" defer></script>
+{% endblock %}
